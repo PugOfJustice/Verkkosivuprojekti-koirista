@@ -1,0 +1,796 @@
+/*Sivun massa*/
+h1 {
+    text-align:center;
+    margin-top: 40px;
+
+}
+.linkki{
+    color:#000000;
+    font-size: 1rem;
+    font-family:'Times New Roman', Times, serif
+}
+body {
+    background-color: #F5DEB3;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*mopsi teksti*/
+
+.mopsi-teksti p {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #000000;
+    margin-bottom: 30px;
+    max-width: 800px;
+}
+
+
+h2{
+    text-align: center;
+    margin-top: 20px;
+}
+
+p {
+    max-width: 600px;
+    margin: 0;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:50px;
+
+}
+
+h3 {
+    text-align: center;
+    text-shadow: 1px 1px 2px #79552f;
+    font-size: 2rem;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.paperi-tausta {
+    background-image: url("paperi.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.text-box {
+    background-color: rgba(245, 222, 179, 0.9);
+
+    padding: 30px;
+    margin: 40px auto;
+
+    max-width: 800px;
+
+    border: 3px solid #79552f;
+    border-radius: 12px;
+
+    color: #382719;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+/* mopsivideotausta */
+
+.koira {
+    float: right;
+    margin-right: 20px;
+}
+
+.koira img {
+    width: 350px;
+    height: auto;
+    max-width: 100%;
+}
+
+/* NAVBAR */
+.oma-navbar {
+    background-color: #F5DEB3;
+    border-radius: 3px;
+}
+
+/* Kaikki navbarin linkit */
+.oma-navbar .navbar-link {
+    color: #382719;
+    text-decoration: none;
+    padding: 10px 8px;
+    transition: 0.3s;
+}
+.oma-navbar .nav-link {
+    line-height: 1.5;
+    font-size: 1.3rem;
+    font-family:'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    color: black
+}
+/* Linkkien välit */
+.oma-navbar .navbar-nav {
+    gap: 20px;
+}
+
+/* Linkkien hover-efekti */
+.oma-navbar .nav-link:hover {
+    color: #79552f;
+    transform: scale(1.05);
+}
+
+/* Koti-painike */
+.koti-painike {
+    background-color: #382719;
+    border: 3px solid #79552f;
+    border-radius: 15px;
+    color: #F5DEB3 !important;
+    padding: 10px 20px !important;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.koti-painike:hover {
+    background-color: rgba(245, 222, 179, 0.9);
+    color: #79552f !important;
+    transform: scale(1.02);
+}
+
+/* Lomake */
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 150px;
+    margin: auto;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #F5DEB3;
+    border: 2px solid #79552f;
+    border-color: #79552f;
+    
+}
+.form-container input,
+.form-container textarea {
+    background-color: #F5DEB3;
+    border: 2px solid #79552f;
+    border-color: #79552f;
+}
+.form-container {
+    max-width: 700px;
+    margin: 60px auto;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"] {
+    display: block;
+    width: 70%;
+    margin: 10px auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.form-container input:hover[type="submit"] {
+    background-color: #382719;
+    color: #F5DEB3;
+    border: 2px solid #79552f;
+    padding: 2px 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/*sivupaneeli ja sen sisältö*/
+
+.offcanvas{
+    background-color: #F5DEB3;
+}
+
+.kroppa{
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 15px;
+    margin-right: 40px;
+}
+
+.titteli {
+    font-family:'Times New Roman', Times, serif;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+
+.noppa {
+    width: 100%;
+    text-align: center;
+}
+
+.noppa img {
+    max-width: 100%;
+    height: auto;
+}
+.sidebar-toggle {
+    position:fixed;
+    left:0;
+    top: 40%;
+    height: 200px;
+    z-index: 3;
+}
+button.sidebar-toggle {
+    background-color: #382719;
+    border-color: #79552f;
+    color: #F5DEB3;
+    border-width:3px;
+}
+.sidebar-toggle:hover {
+    background-color: rgba(245, 222, 179, 0.9);
+    color: rgb(255, 255, 255);
+    border-color: #79552f;
+}
+.carousel {
+    width: 40% !important;
+    height: 100%;
+    max-width: 100%;
+    margin: 0;
+    margin-left: 150px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #382719;
+    border: 2px solid #F5DEB3;
+    border-radius: 50%;
+    background-size: 60%;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+
+.carousel img {
+    width: 100%;
+    max-width: 100%;
+    height: 500px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 15, 1));
+}
+.mopsi3 {
+    margin-top: 100px;
+    width: 100%;
+    height: 500px !important;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 15, 1));
+}
+
+/* MAGIC EFFECT tehty AI avulla */
+.magic-effect {
+    position: relative;
+    z-index: 1;
+
+    width: 150px;
+    height: 150px;
+    margin: 20px 40px 20px 0;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid #FFD477;
+    border-radius: 50%;
+
+    color: #efcb00;
+    font-size: 55px;
+    text-align: center;
+    line-height: 85px;
+
+    box-shadow:
+        0 0 10px #fff53c,
+        inset 0 0 10px #ffcc00;
+
+
+    background: radial-gradient(
+        circle,
+        rgba(255, 245, 194, 0.7) 0%,
+        rgba(214, 164, 66, 0.4) 45%,
+        rgba(128, 85, 31, 0.2) 100%
+    );
+
+    animation: magic-spin 30s linear infinite,
+               magic-glow 3s ease-in-out infinite alternate;
+}
+
+/* Pyörimisliike */
+@keyframes magic-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Kultainen hehkuminen */
+@keyframes magic-glow {
+    from {
+        box-shadow:
+            0 0 5px #D6A442,
+            inset 0 0 5px #FFE08A;
+    }
+    to {
+        box-shadow:
+            0 0 18px #FFD477,
+            inset 0 0 12px #FFF5C2;
+    }
+}
+.magic-rays {
+    position: absolute;
+    inset: -35px;
+    border-radius: 50%;
+    pointer-events: none;
+
+    background: repeating-conic-gradient(
+        #FFD477 0deg 1deg,
+        transparent 1deg 45deg
+    );
+
+    mask-image: radial-gradient(
+        circle,
+        transparent 0% 55%,
+        black 65% 72%,
+        transparent 80%
+    );
+
+    animation: rays-spin 30s linear infinite;
+}
+
+@keyframes rays-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Video container */
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    border: 5px solid #090909;
+}
+
+/* Taustavideo */
+.video-container video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* Karuselli videon päälle */
+.video-container .carousel {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    width: 60%;
+}
+
+.video-container .carousel-inner,
+.video-container .carousel-item {
+    height: 100%;
+}
+
+/* Karusellin kuvat */
+.video-container .carousel-item img {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 15, 1));
+}
+
+
+
+/* Mopsivideo-teksti */
+.mopsivideo-teksti {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 35%;
+    z-index: 2;
+}
+
+.mopsivideo-teksti h1 {
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 4rem;
+    margin: 0;
+        text-shadow:
+        0 0 10px black,
+        0 0 20px black,
+        0 0 40px black,
+        4px 4px 8px black;
+}
+.huskyvideo-teksti h1 {
+    position: absolute;
+    top: 50%;
+    bottom: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    z-index: 2;
+    font-size: 4rem;
+     text-shadow:
+        0 0 10px black,
+        0 0 20px black,
+        0 0 40px black,
+        4px 4px 8px black;
+}
+
+
+.pitvideo-teksti h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    bottom: 20%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    z-index: 2;
+    font-size: 4rem;
+     text-shadow:
+        0 0 10px black,
+        0 0 20px black,
+        0 0 40px black,
+        4px 4px 8px black;
+}
+.video-overlay {
+    position: absolute;
+    top: 50%;
+    left: 85%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}
+.video-overlay img {
+    filter: drop-shadow(0 5px 20px rgba(0, 0, 0, 1));
+}
+.video-overlay.huskykuva {
+    top: 60%;
+}
+
+
+/* tekstit ja listat*/
+
+.bull-tekstivierekkain {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+
+.bull-tekstivasen {
+    width: 40%;
+    margin-left: 100px;
+    margin-bottom: 100px;
+}
+
+.bull-tekstilista {
+    width: 40%;
+    margin-top: 40px;
+    background-color: #ffe1b3;
+    border: 2px solid #8B4513;
+    border-radius: 15px;
+}
+
+.bull-tekstilista h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 0 0 30px 0;
+    margin-top: 20px;
+}
+
+.bull-tekstilista ul {
+    font-size: 1.1rem;
+    line-height: 2;
+    padding-left: 40px;
+    margin: 0;
+    margin-bottom: 50px;
+    
+}
+.bull-tekstivasen {
+    width: 40%;
+    margin-left: 100px;
+    margin-bottom: 100px;
+    font-size: 1.2rem
+}
+
+.mopsi-tekstivierekkain {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+
+.mopsi-tekstilista {
+    width: 40%;
+    margin-top: 40px;
+    margin-left: 100px;
+    padding: 25px;
+    background-color: #ffe1b3;
+    border: 2px solid #8B4513;
+    border-radius: 15px;
+}
+
+.mopsi-tekstilista h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 0 0 30px 0;
+}
+
+.mopsi-tekstilista ul {
+    font-size: 1.1rem;
+    line-height: 2;
+    padding-left: 40px;
+    margin: 0;
+}
+.mopsi-tekstivasen {
+    width: 40%;
+    margin-left: 100px;
+    margin-bottom: 100px;
+    font-size: 1.2rem;
+
+}
+.husky-tekstivierekkain {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.husky-tekstilista {
+    width: 40%;
+    margin-top: 40px;
+    margin-left: 100px;
+    background-color: #ffe1b3;
+    border: 2px solid #8B4513;
+    border-radius: 15px;
+}
+
+.husky-tekstilista h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 0 0 30px 0;
+    margin-top: 20px;
+}
+
+.husky-tekstilista ul {
+    font-size: 1.3rem;
+    line-height: 2;
+    padding-left: 40px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+.husky-tekstivasen {
+    width: 40%;
+    margin-left: 100px;
+    margin-bottom: 100px;
+    font-size: 1.2rem;
+}
+
+/* RESPONSIIIVISUUS */
+@media (max-width: 768px) {
+
+    /* Tekstit allekkain */
+    .bull-tekstivierekkain,
+    .mopsi-tekstivierekkain,
+    .husky-tekstivierekkain {
+        flex-direction: column;
+    }
+    /* Navbarin linkit keskelle */
+.oma-navbar .navbar-collapse {
+    text-align: center;
+}
+
+.oma-navbar .navbar-nav {
+    width: 100%;
+    align-items: center;
+}
+
+.oma-navbar .nav-item {
+    width: 100%;
+    text-align: center;
+}
+
+.oma-navbar .nav-link {
+    justify-content: center;
+}
+
+    /* Sivupaneelin nappi pienellä näytöllä */
+    .sidebar-toggle {
+        height: 120px;
+        font-size: 0.8rem;
+        padding: 5px;
+        top: 40%;
+    }
+    
+
+
+    button.sidebar-toggle {
+        border-width: 2px;
+    }
+
+    /* Tekstipalstat */
+    .bull-tekstivasen,
+    .bull-tekstilista,
+    .mopsi-tekstivasen,
+    .mopsi-tekstilista,
+    .husky-tekstivasen,
+    .husky-tekstilista {
+        width: 90%;
+        margin: 20px auto;
+        box-sizing: border-box;
+    }
+
+    /* Karuselli */
+    .carousel {
+        width: 100% !important;
+        margin-left: 0;
+    }
+
+    /* Kuvat */
+    .koira img,
+    .noppa img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Videon korkeus */
+    .video-container {
+        height: 400px;
+    }
+    /* Tekstikenttä pienellä näytöllä */
+textarea {
+    width: 60%;
+    min-height: 120px;
+    font-size: 0.9rem;
+    padding: 8px;
+}
+
+    /* Videon päällä olevat otsikot */
+    .huskyvideo-teksti h1,
+    .pitvideo-teksti h1 {
+        font-size: 2rem;
+        top:40%
+    }
+   .mopsivideo-teksti h1 {
+    font-size: 2rem;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+}
+ .mopsivideo-teksti {
+    font-size: 2rem;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+}
+    /* Husky- ja Pitbull-kuvat */
+    .huskykuva img,
+    .pitbullkuva img {
+        max-width: 45vw;
+        height: auto;
+    }
+
+    /* Husky-kuvan sijainti */
+    .video-overlay.huskykuva {
+        top: 70%;
+    }
+    .video-overlay.pitbullkuva{
+        top:70%;
+    }
+    
+}
+
+
+/*kysely*/
+.quiz-container {
+    margin-top: 50px;
+    max-width: 600px;
+}
+
+.quiz-header {
+    text-align: center;
+}
+
+.quiz-question {
+    font-size: 1.5rem;
+    font-family:'Times New Roman', Times, serif
+}
+
+.quiz-option {
+    cursor: pointer;
+    background-color: white;
+    font-family:'Times New Roman', Times, serif
+}
+
+
+.result {
+    display: none;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Koiratestin ulkoasu */
+.quiz-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #F5DEB3;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.quiz-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.quiz-header h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.quiz-header p {
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+}
+
+.quiz-option {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px !important;
+    cursor: pointer;
+}
+
+#next-button {
+    margin-top: 15px;
+}
+
+.result {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.result h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.quiz-option.active {
+    background-color: #ffffff;
+    border-color: #8B4513;
+    color: black;
+}
+#next-button {
+    background-color:#382719;
+    border-color:#000000;
+}

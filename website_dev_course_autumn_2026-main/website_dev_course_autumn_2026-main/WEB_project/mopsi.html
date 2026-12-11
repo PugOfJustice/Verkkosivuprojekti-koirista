@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Koirasivu</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+<!-- sivupalkki -->
+ <button class="btn sidebar-toggle oma-nappi" type="button"
+    data-bs-toggle="offcanvas"
+    data-bs-target="#staticBackdrop"
+    aria-controls="staticBackdrop">
+    ☰
+</button>
+<div class="offcanvas offcanvas-start" role="dialog" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title titteli" id="staticBackdropLabel">Miksi tämä aihe?</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body kroppa">
+    <div>
+      Inspiraatiota hieman spesifiin aiheeseen sain rakkaudestani pelejä ja eläimiä kohtaan. Mediassa on paljon eläinvetoisia tarinoita ja hahmoja, joista ideoita saattaa vyörytä.
+
+      <div class="noppa">
+      <img src="noppa.png" alt="Noppa">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- yläkulman navbar -->
+    <nav class="navbar navbar-expand-lg oma-navbar">
+  <div class="container-fluid">
+    <a class="navbar-link koti-painike" href="index.html">Koti</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link bullinkki" href="pitbull.html">Pitbull</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mopsilinkki" href="mopsi.html">Mopsi</a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link huskylinkki" href="husky.html">Husky</a>
+        </li>
+         <li class="nav-item">
+         <a class="nav-link Kyselylinkki" href="kysely.html">Mikä koira olet?</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="video-container">
+
+    <!-- Taustavideo -->
+    <video autoplay muted loop playsinline>
+        <source src="https://cdn.pixabay.com/video/2021/08/10/84530-585553713_large.mp4" type="video/mp4">
+    </video>
+        <div class="video-text mopsivideo-teksti">
+        <h1>Mopsi fantasiamaailmassa</h1>
+    </div>
+
+  <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="tahvo.png" class="d-block w-100" alt="tahvo">
+    </div>
+    <div class="carousel-item">
+      <img src="mopsi2.png" class="d-block w-100" alt="jokumopsi">
+    </div>
+    <div class="carousel-item mopsi3">
+      <img src="mopsi3.png" class="d-block w-100" alt="mopsi3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+ <div class="mopsi-tekstivierekkain">
+<div class="mopsi-tekstivasen">
+    <p>
+Fantasiamaailmassa mopsi voisi toimia esimerkiksi kuninkaan hovikoirana, Narrina tai velhon pienenä seurakoirana, joka seuraa tätä taikaseikkailuissa. Mopsi voisi toimia kylän maskottina, joka piristää asukkaita ja tuo iloa ympärilleen.
+    </p>
+
+    <p>
+Mopsin persoonallinen ulkonäkö ja hauska olemus sopisivat hyvin fantasiamaailman viihdyttäjäksi tai taikurin kumppaniksi. Vaikka se on pienikokoinen, se voisi osoittaa suurta rohkeutta ja uskollisuutta ystävilleen tai vähintään nostaa mieltä.    </p>
+
+    <p>
+Voimakkaiden fyysisten ominaisuuksien puutetteet korvaantuvat karismalla ja söpöydellä, kun tämä nallen näköinen kompakti koira viihdyttää koko kansaa.    </p>
+</div>
+
+<div class="mopsi-tekstilista">
+
+    <h2>Mopsin ominaisuudet</h2>
+
+    <ul>
+        <li>Seurallinen - Mopsi kaipaa ja antaa paljon seuraa ja läheisyyttä.</li>
+        <li>Söpö - Ulkoisilta piirteiltään mopsi on luotu hurmaamaan kaikki ketä se lähestyy.</li>
+        <li>Kompakti - Ei vie paljoa tilaa, ellei niin päätä itse tehdä.</li>
+    </ul>
+
+</div>  
+</div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
